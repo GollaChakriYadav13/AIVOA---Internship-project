@@ -1,0 +1,27 @@
+To: Quality Assurance Director, AIVOA Life Sciences
+From: City General Hospital Pharmacy (Dr. Sarah Jenkins)
+Date: 2026-07-28
+Subject: Urgent: Particulate Contamination in Sterile Infusion Batch B20491
+
+Dear QA Team,
+
+We are writing to report a critical quality issue with a recent shipment of Paracetamol 10mg/ml IV Infusion bottles (100ml size). 
+
+During standard pre-administration visual inspections this morning in our ICU department, our clinical pharmacists identified visible black particulate matter floating inside two intact, unopened glass bottles. Upon closer inspection under light, the particles resemble small glass shards or rubber stopper shavings. 
+
+The details of the affected product are as follows:
+- Product Name: Paracetamol IV Infusion
+- Product Strength: 10mg/ml (100ml bottle)
+- Batch/Lot Number: B20491
+- Manufacturing Date: 2026-03-12
+- Expiry Date: 2028-03-12
+- Quantity Impacted: 150 vials currently held in our inventory
+
+Given that this is a sterile, large-volume parenterals (LVP) drug intended for direct intravenous infusion, any foreign particulate contamination represents a severe patient health hazard (embolism, sepsis, etc.). 
+
+We have quarantined the remaining 150 vials of this batch in our hospital pharmacy warehouse. Please instruct us on how to return these samples for official quality testing and advise us of your root cause investigation findings immediately.
+
+Sincerely,
+Dr. Sarah Jenkins
+Head of Clinical Pharmacy Services
+City General Hospital
